@@ -51,9 +51,9 @@ Output:
 ## Solution
 
 **Language:** Java  
-**Runtime:** 6 ms (beats 85.95%)  
-**Memory:** 44.8 MB (beats 36.63%)  
-**Submitted:** 2026-12-12T17:43:40.974Z  
+**Runtime:** 2 ms  
+**Memory:** 42.3 MB  
+**Submitted:** 2026-12-12T17:44:15.456Z  
 
 ```java
 import java.util.*;
