@@ -44,9 +44,9 @@ Output: 2
 ## Solution
 
 **Language:** Java  
-**Runtime:** 0 ms  
-**Memory:** 42.1 MB  
-**Submitted:** 2027-01-01T15:00:22.936Z  
+**Runtime:** 2 ms (beats 95.59%)  
+**Memory:** 63.2 MB (beats 12.28%)  
+**Submitted:** 2027-01-01T15:01:07.903Z  
 
 ```java
 class Solution {
@@ -62,7 +62,7 @@ class Solution {
             maj = nums[i] ;
              
         } 
-        else  if (count == 1 ){
+        else  if (nums[i]== maj ){
             count ++;
         }
 else {
